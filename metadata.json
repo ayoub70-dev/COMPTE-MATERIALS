@@ -1,0 +1,8 @@
+{
+  "name": "COMPTE-MATERIALS",
+  "description": "Imported repository workspace for ayoub70-dev/COMPTE-MATERIALS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
